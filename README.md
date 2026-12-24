@@ -1,5 +1,7 @@
 # Florida Highway Noise Hotspots
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25613512.svg)](https://doi.org/10.5281/zenodo.25613512)
+
 County-level screening for where homes near Florida's highways may need noise barriers. The tool uses public data only. For each county, it:
 
 1. estimates worst-hour traffic noise at every home near a limited-access highway,
