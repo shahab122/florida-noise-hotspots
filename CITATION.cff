@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "Florida Highway Noise Hotspots: county-level screening for noise barrier need"
 version: 1.0.0
 date-released: 2026-12-23
+doi: 10.5281/zenodo.25613512
 license: MIT
 repository-code: "https://github.com/shahab122/florida-noise-hotspots"
 authors:
